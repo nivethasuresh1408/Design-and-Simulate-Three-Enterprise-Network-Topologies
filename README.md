@@ -11,7 +11,8 @@ The purpose of this practical task is to configure the PCs, switches, and router
 *  This experiment also verifies whether the configured network supports successful end-to-end connectivity using the ping command.
 
 ## NETWORK DIAGRAM:
-<img width="1572" height="1013" alt="image" src="https://github.com/user-attachments/assets/fdad3318-120a-411c-a4f7-5680883d6f87" />
+<img width="1410" height="879" alt="image" src="https://github.com/user-attachments/assets/9feb3a27-f534-4bdc-9eca-ce720740c9cd" />
+
 
 ## DESCRIPTION:
 The network contains three LANs, each connected to a router:
